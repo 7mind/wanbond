@@ -14,8 +14,8 @@ see [install.md](install.md); for the front-door overview see the
 We embed [amneziawg-go](https://github.com/amnezia-vpn/amneziawg-go) as a library
 for TUN management, the Noise handshake, AEAD encryption, key rotation (rekey),
 endpoint roaming, and keepalives. The local `third_party/amneziawg-go` source is
-the AmneziaWG Go engine `v3.1.20260828` (module `github.com/amnezia-vpn/amneziawg-go/v3`,
-commit `b5928ef`) plus engine-generic local patches:
+the AmneziaWG Go engine `v3.1.20261116` (module `github.com/amnezia-vpn/amneziawg-go/v3`,
+commit `08fe3d3`) plus engine-generic local patches:
 
 - `conn.BindPacketSender`: local per-datagram flow and pure-TCP-ACK metadata,
   classified before encryption and handed to the Bind with each send batch.
@@ -27,7 +27,8 @@ commit `b5928ef`) plus engine-generic local patches:
   (`transportPaddingSize`), instead of in the encryption workers.
 - The unmerged upstream PR #169 correction for issue #168: a packet read while
   a UAPI update changed S4 is re-based to the current transport padding.
-- The one-line upstream #157 test fix so `go vet ./device/...` remains a valid gate.
+- The one-line upstream #157 test fix is in the v3.1.20261116 base (absorbed
+  upstream, no local hunk), so `go vet ./device/...` remains a valid gate.
 - The RFC 6479 anti-replay window (`replay.ringBlocks`) is 131008 messages
   instead of 8128: real-time datagrams are delivered ahead of bulk the
   resequencer still holds for repair, so counters arrive out of order by as
