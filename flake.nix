@@ -32,7 +32,7 @@
           src = ./.;
           # Updated whenever go.mod dependencies or the local replaced module change;
           # see `nix build` error output.
-          vendorHash = "sha256-jySdNjmizD5EG+5MsPZOPe99D8/vaarRKnmZPCOnnMY=";
+          vendorHash = "sha256-xMgLW6Uh0PVPwddD7exUbIam8mzINyGQIl5uMctcfzI=";
           subPackages = [ "cmd/wanbond" ];
           preBuild = ''cp -r ${monitorUI}/. internal/monitor/dist/'';
           env.CGO_ENABLED = 0;

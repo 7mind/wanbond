@@ -2,13 +2,13 @@ module github.com/7mind/wanbond
 
 go 1.26.4
 
-// v3.1.20260828 (b5928ef) plus local engine patches: send completion,
+// v3.1.20261116 (08fe3d3) plus local engine patches: send completion,
 // outbound admission/statistics, encrypted-flow metadata, and the unmerged
 // S4 TUN-read rebase from upstream PR #169. See docs/design.md.
 replace github.com/amnezia-vpn/amneziawg-go/v3 => ./third_party/amneziawg-go
 
 require (
-	github.com/amnezia-vpn/amneziawg-go/v3 v3.1.20260828
+	github.com/amnezia-vpn/amneziawg-go/v3 v3.1.20261116
 	github.com/pelletier/go-toml/v2 v2.4.2
 	github.com/prometheus/client_golang v1.23.2
 	github.com/prometheus/client_model v0.6.2
