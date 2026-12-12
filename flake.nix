@@ -2,7 +2,7 @@
   description = "wanbond — resilient WAN-bonding tunnel with adaptive FEC";
 
   inputs = {
-    nixpkgs.url = "flake:nixpkgs";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     flake-utils.url = "github:numtide/flake-utils";
   };
 
